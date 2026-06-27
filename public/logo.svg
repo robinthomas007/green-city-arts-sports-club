@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Green City Arts & Sports Club logo">
+  <rect width="64" height="64" rx="16" fill="#16A34A" />
+  <!-- G -->
+  <path d="M44 22a13 13 0 1 0 0 20" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none" />
+  <path d="M44 32h-9" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  <!-- Coconut palm -->
+  <path d="M30 44c0-6 1.5-11 2.5-14" stroke="#D4A017" stroke-width="2.5" stroke-linecap="round" />
+  <g stroke="#BBF7D0" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M33 30c-4-3-8-3-11-1" />
+    <path d="M33 30c4-3 8-3 11-1" />
+    <path d="M33 30c-2-4-2-8 0-11" />
+    <path d="M33 30c-5-1-9 1-11 4" />
+    <path d="M33 30c5-1 9 1 11 4" />
+  </g>
+</svg>
